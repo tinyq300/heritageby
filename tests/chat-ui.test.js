@@ -3,8 +3,8 @@ const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const vm = require('node:vm');
-const heroines = require('../js/heroines.js');
-const policy = require('../js/chat-policy.js');
+const heroines = require('../public/assets/js/data/heroines.js');
+const policy = require('../public/assets/js/chat-policy.js');
 
 function ui(fetchImpl, config) {
     const nodes = new Map();
@@ -20,7 +20,8 @@ function ui(fetchImpl, config) {
     const context = vm.createContext({ document, heroines, currentHeroineId: 'euphrosyne', HeritageChat: policy,
         location: { protocol: 'http:', search: '', hostname: config ? 'tinyq300.github.io' : 'localhost' },
         HeritageChatConfig: config, URL, URLSearchParams, AbortController, setTimeout, clearTimeout, fetch: fetchImpl });
-    vm.runInContext(fs.readFileSync(require.resolve('../js/chat.js'), 'utf8'), context);
+    vm.runInContext(fs.readFileSync(require.resolve('../public/assets/js/api-client.js'), 'utf8'), context);
+    vm.runInContext(fs.readFileSync(require.resolve('../public/assets/js/chat.js'), 'utf8'), context);
     return { context, document, nodes };
 }
 

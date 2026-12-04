@@ -1,10 +1,10 @@
 'use strict';
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
-const { execFileSync } = require('node:child_process');
+const { buildApi } = require('../scripts/build-api.cjs');
 const { readFileSync } = require('node:fs');
 const { join } = require('node:path');
-const { answerChat } = require('../api/chat-service.cjs');
+const { answerChat } = require('../backend/services/chat-service.cjs');
 const ORIGIN = 'https://tinyq300.github.io';
 const request = (body, origin = ORIGIN, headers = {}) => new Request('https://api.example/api/chat', {
     method: 'POST', headers: { Origin: origin, 'Content-Type': 'application/json', 'CF-Connecting-IP': '192.0.2.1', ...headers },
@@ -12,7 +12,7 @@ const request = (body, origin = ORIGIN, headers = {}) => new Request('https://ap
 });
 const question = { heroineId: 'euphrosyne', message: 'Расскажи о кресте' };
 async function worker(fetchImpl) {
-    const { createWorker } = await import('../api/worker-runtime.mjs');
+    const { createWorker } = await import('../backend/worker-runtime.mjs');
     return createWorker({ answerChat, fetchImpl });
 }
 
@@ -74,8 +74,8 @@ test('API: ограничение частоты работает до обра�
 
 test('Собранный API является самостоятельным Worker и сохраняет историческую базу', async () => {
     const root = join(__dirname, '..');
-    execFileSync(process.execPath, ['scripts/build-api.cjs'], { cwd: root });
-    const source = readFileSync(join(root, 'dist-api/index.js'), 'utf8');
+    buildApi();
+    const source = readFileSync(join(root, 'dist/api/worker.mjs'), 'utf8');
     const { default: api } = await import('data:text/javascript;base64,' + Buffer.from(source).toString('base64'));
     const response = await api.fetch(request(question));
     assert.equal(response.status, 200);

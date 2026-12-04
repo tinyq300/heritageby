@@ -1,0 +1,11 @@
+name = "heritageby-api"
+main = "../dist/api/worker.mjs"
+compatibility_date = "2026-11-20"
+workers_dev = true
+
+[vars]
+ALLOWED_ORIGINS = "https://tinyq300.github.io"
+OPENROUTER_MODEL = "openrouter/free"
+OPENROUTER_TTS_MODEL = "heygen/heygen-voice-1-turbo:free"
+
+# OPENROUTER_API_KEY is a runtime secret, never a value in this file.

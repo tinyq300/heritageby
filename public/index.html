@@ -1,0 +1,1601 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вечные Образы: Наследие Женщин Беларуси</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Philosopher:wght@400;700&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+        <style>
+        :root {
+            --burgundy: #8B1538;
+            --deep-red: #A52A2A;
+            --cream: #F5F0E8;
+            --gold: #D4AF37;
+            --dark-green: #2F4F2F;
+            --white: #FFFFFF;
+            --charcoal: #2C2C2C;
+            --soft-gray: #E8E4DC;
+            --font-display: 'Philosopher', sans-serif;
+            --font-body: 'Cormorant Garamond', serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background: var(--cream);
+            color: var(--charcoal);
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(139, 21, 56, 0.02) 2px, rgba(139, 21, 56, 0.02) 4px),
+                repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(139, 21, 56, 0.02) 2px, rgba(139, 21, 56, 0.02) 4px);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        header {
+            position: relative;
+            background: linear-gradient(135deg, var(--burgundy) 0%, var(--deep-red) 100%);
+            color: var(--white);
+            padding: 4rem 2rem;
+            text-align: center;
+            box-shadow: 0 8px 32px rgba(139, 21, 56, 0.3);
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: repeating-linear-gradient(45deg, transparent, transparent 20px, rgba(255, 255, 255, 0.03) 20px, rgba(255, 255, 255, 0.03) 40px);
+            animation: slidePattern 60s linear infinite;
+        }
+
+        @keyframes slidePattern {
+            0% {
+                transform: translate(0, 0);
+            }
+
+            100% {
+                transform: translate(40px, 40px);
+            }
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        h1 {
+            font-family: var(--font-display);
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+            animation: fadeInDown 1s ease-out;
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            font-weight: 300;
+            letter-spacing: 1px;
+            opacity: 0.95;
+            animation: fadeInUp 1s ease-out 0.3s both;
+        }
+
+        .year-badge {
+            display: inline-block;
+            margin-top: 1.5rem;
+            padding: 0.75rem 2rem;
+            background: var(--gold);
+            color: var(--charcoal);
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            font-weight: 700;
+            border-radius: 50px;
+            box-shadow: 0 4px 16px rgba(212, 175, 55, 0.4);
+            animation: fadeInUp 1s ease-out 0.6s both;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        nav {
+            position: sticky;
+            top: 0;
+            background: var(--white);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+            padding: 1rem 2rem;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        nav a {
+            font-family: var(--font-display);
+            text-decoration: none;
+            color: var(--charcoal);
+            font-size: 1.1rem;
+            font-weight: 500;
+            position: relative;
+            transition: color 0.3s;
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--burgundy);
+            transition: width 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--burgundy);
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+            position: relative;
+        }
+
+        .intro-section {
+            text-align: center;
+            margin-bottom: 4rem;
+            padding: 3rem;
+            background: var(--white);
+            border-radius: 16px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+            animation: fadeIn 1s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        .intro-section h2 {
+            font-family: var(--font-display);
+            font-size: 2.5rem;
+            color: var(--burgundy);
+            margin-bottom: 1.5rem;
+        }
+
+        .intro-section p {
+            font-size: 1.3rem;
+            line-height: 1.8;
+            color: var(--charcoal);
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .timeline-section {
+            margin-bottom: 4rem;
+        }
+
+        .timeline-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .timeline-header h2 {
+            font-family: var(--font-display);
+            font-size: 2.8rem;
+            color: var(--burgundy);
+            margin-bottom: 1rem;
+        }
+
+        .timeline-header p {
+            font-size: 1.2rem;
+            color: var(--charcoal);
+            opacity: 0.8;
+        }
+
+        .timeline-container {
+            position: relative;
+            padding: 2rem 0;
+        }
+
+        .timeline-line {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(to bottom, var(--burgundy), var(--gold));
+            border-radius: 2px;
+        }
+
+        .timeline-period {
+            position: relative;
+            margin-bottom: 4rem;
+            animation: slideInTimeline 0.8s ease-out both;
+        }
+
+        .timeline-period:nth-child(1) {
+            animation-delay: 0.1s;
+        }
+
+        .timeline-period:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .timeline-period:nth-child(3) {
+            animation-delay: 0.3s;
+        }
+
+        .timeline-period:nth-child(4) {
+            animation-delay: 0.4s;
+        }
+
+        .timeline-period:nth-child(5) {
+            animation-delay: 0.5s;
+        }
+
+        .timeline-period:nth-child(6) {
+            animation-delay: 0.6s;
+        }
+
+        .timeline-period:nth-child(7) {
+            animation-delay: 0.7s;
+        }
+
+        @keyframes slideInTimeline {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .timeline-period:nth-child(odd) .period-content {
+            margin-right: 55%;
+            text-align: right;
+        }
+
+        .timeline-period:nth-child(even) .period-content {
+            margin-left: 55%;
+            text-align: left;
+        }
+
+        .period-marker {
+            position: absolute;
+            left: 50%;
+            top: 0;
+            transform: translateX(-50%);
+            width: 24px;
+            height: 24px;
+            background: var(--gold);
+            border: 4px solid var(--white);
+            border-radius: 50%;
+            box-shadow: 0 0 0 4px var(--burgundy);
+            z-index: 10;
+        }
+
+        .period-content {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 6px 24px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .period-content:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 36px rgba(139, 21, 56, 0.2);
+        }
+
+        .period-title {
+            font-family: var(--font-display);
+            font-size: 1.8rem;
+            color: var(--burgundy);
+            margin-bottom: 0.75rem;
+            font-weight: 700;
+        }
+
+        .period-dates {
+            font-size: 1rem;
+            color: var(--gold);
+            font-weight: 600;
+            margin-bottom: 1rem;
+            letter-spacing: 1px;
+        }
+
+        .period-description {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: var(--charcoal);
+            margin-bottom: 1.5rem;
+            opacity: 0.85;
+        }
+
+        .women-list {
+            margin-top: 1.5rem;
+        }
+
+        .woman-card {
+            background: var(--soft-gray);
+            padding: 1.25rem;
+            margin-bottom: 1rem;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s;
+            border-left: 4px solid var(--burgundy);
+        }
+
+        .woman-card:hover {
+            background: var(--cream);
+            transform: translateX(5px);
+            box-shadow: 0 4px 16px rgba(139, 21, 56, 0.15);
+        }
+
+        .woman-name {
+            font-family: var(--font-display);
+            font-size: 1.3rem;
+            color: var(--burgundy);
+            font-weight: 700;
+            margin-bottom: 0.3rem;
+        }
+
+        .woman-years {
+            font-size: 0.95rem;
+            color: var(--gold);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .woman-description {
+            font-size: 1.05rem;
+            line-height: 1.6;
+            color: var(--charcoal);
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.75);
+            /* Затемнение чуть мягче */
+            backdrop-filter: blur(5px);
+            /* Размытие фона для глубины */
+            z-index: 2000;
+            overflow-y: auto;
+            padding: 40px 20px;
+            /* Отступы от краев экрана, чтобы не липло */
+        }
+
+        .modal.active {
+            display: flex;
+            align-items: flex-start;
+            /* Начинаем сверху, но с отступом */
+            justify-content: center;
+        }
+
+        .modal-content {
+            background: var(--white);
+            max-width: 700px;
+            /* Чуть сузили для стройности */
+            width: 100%;
+            border-radius: 24px;
+            /* Более плавные углы */
+            overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            position: relative;
+            margin: auto;
+            /* Центрирование */
+            animation: modalSlideIn 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        @keyframes modalSlideIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px) scale(0.98);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .modal-header {
+            background: linear-gradient(135deg, var(--burgundy), var(--deep-red));
+            color: var(--white);
+            padding: 3rem 2.5rem 2rem;
+            /* Увеличили отступы сверху */
+            text-align: center;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(0, 0, 0, 0.2);
+            border: none;
+            color: var(--white);
+            font-size: 24px;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s;
+            z-index: 10;
+        }
+
+        .modal-close:hover {
+            background: rgba(0, 0, 0, 0.4);
+            transform: rotate(90deg);
+        }
+
+        .chronicle-header {
+            background: linear-gradient(135deg, var(--gold), var(--burgundy));
+        }
+
+        .modal-body {
+            padding: 2.5rem;
+            /* Хороший "воздух" внутри */
+            background: var(--white);
+        }
+
+        .modal-name {
+            font-family: var(--font-display);
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            line-height: 1.1;
+        }
+
+        .modal-years {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        .modal-description {
+            font-size: 1.25rem;
+            line-height: 1.7;
+            color: var(--charcoal);
+            margin-bottom: 2rem;
+        }
+
+        .modal-quote {
+            padding: 2rem;
+            background: var(--cream);
+            border-left: 5px solid var(--gold);
+            border-radius: 0 16px 16px 0;
+            font-style: italic;
+            font-size: 1.2rem;
+            color: var(--burgundy);
+            position: relative;
+        }
+
+        .modal-quote.summary::before { content: none; }
+
+        .modal-quote::before {
+            content: '“';
+            position: absolute;
+            top: -10px;
+            left: 10px;
+            font-size: 4rem;
+            color: var(--gold);
+            opacity: 0.3;
+            font-family: serif;
+        }
+
+        #modalImage {
+            width: 100%;
+            max-height: 450px;
+            object-fit: cover;
+            border-radius: 16px;
+            /* Скругляем саму фотку */
+            margin-bottom: 2rem;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+            /* Легкая тень под фото */
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .section {
+            margin-bottom: 4rem;
+            padding: 3rem;
+            background: var(--white);
+            border-radius: 16px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+            text-align: center;
+        }
+
+        .section h2 {
+            font-family: var(--font-display);
+            font-size: 2.5rem;
+            color: var(--burgundy);
+            margin-bottom: 1.5rem;
+        }
+
+        .section p {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: var(--charcoal);
+            max-width: 800px;
+            margin: 0 auto 2rem auto;
+        }
+
+        .chronicle-form {
+            width: 100%;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+            text-align: left;
+        }
+
+        .form-group label {
+            display: block;
+            font-family: var(--font-display);
+            font-weight: 700;
+            color: var(--burgundy);
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        .form-group input[type="text"],
+        .form-group input[type="email"],
+        .form-group textarea {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            border: 2px solid #ccc;
+            border-radius: 8px;
+            font-family: var(--font-body);
+            font-size: 1.1rem;
+            transition: border-color 0.3s;
+            background: var(--white);
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--gold);
+        }
+
+        .cta-button,
+        .submit-button {
+            display: inline-block;
+            margin-top: 2rem;
+            padding: 1rem 2.5rem;
+            background: var(--burgundy);
+            color: var(--white);
+            font-family: var(--font-display);
+            font-size: 1.2rem;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 50px;
+            border: none;
+            box-shadow: 0 6px 20px rgba(139, 21, 56, 0.3);
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .cta-button:hover,
+        .submit-button:hover {
+            background: var(--deep-red);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 28px rgba(139, 21, 56, 0.4);
+        }
+
+        footer {
+            background: var(--charcoal);
+            color: var(--white);
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        footer p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        @media (max-width: 968px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            .subtitle {
+                font-size: 1.2rem;
+            }
+
+            .timeline-period:nth-child(odd) .period-content,
+            .timeline-period:nth-child(even) .period-content {
+                margin-left: 10%;
+                margin-right: 10%;
+                text-align: left;
+            }
+
+            .timeline-line {
+                left: 2rem;
+            }
+
+            .period-marker {
+                left: 2rem;
+            }
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            .timeline-header h2,
+            .section h2 {
+                font-size: 2rem;
+            }
+
+            .modal-content {
+                margin: 1rem;
+            }
+
+            nav ul {
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        @media (max-width: 650px) {
+            .form-row {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+        }
+
+        .chronicle-status-box {
+            display: none;
+            padding: 14px 18px;
+            border-radius: 10px;
+            margin-top: 1.2rem;
+            font-size: 1.05rem;
+            line-height: 1.5;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .chronicle-status-box.loading {
+            display: block;
+            background: #fff8e1;
+            color: #b78103;
+            border: 1px solid #ffe082;
+        }
+
+        .chronicle-status-box.success {
+            display: block;
+            background: #e8f5e9;
+            color: #2e7d32;
+            border: 1px solid #a5d6a7;
+        }
+
+        .chronicle-status-box.error {
+            display: block;
+            background: #ffebee;
+            color: #c62828;
+            border: 1px solid #ffcdd2;
+        }
+
+    
+        /* --- INTRO GRID & RESPONSIVE MOBILE OPTIMIZATIONS --- */
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        @media (max-width: 850px) {
+            .intro-grid {
+                grid-template-columns: 1fr !important;
+                gap: 1.75rem !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+            header {
+                padding: 2.5rem 1rem !important;
+            }
+
+            h1 {
+                font-size: 2rem !important;
+                letter-spacing: 1px !important;
+                line-height: 1.2 !important;
+            }
+
+            .subtitle {
+                font-size: 1.05rem !important;
+            }
+
+            .year-badge {
+                font-size: 0.8rem !important;
+                padding: 0.35rem 0.9rem !important;
+            }
+
+            nav {
+                position: static !important;
+                padding: 0.6rem 0.75rem !important;
+            }
+
+            nav ul {
+                display: flex !important;
+                flex-direction: row !important;
+                flex-wrap: nowrap !important;
+                overflow-x: auto !important;
+                -webkit-overflow-scrolling: touch !important;
+                gap: 0.5rem !important;
+                padding: 4px 2px !important;
+                justify-content: flex-start !important;
+            }
+
+            nav ul::-webkit-scrollbar {
+                display: none !important;
+            }
+
+            nav ul li {
+                flex-shrink: 0 !important;
+            }
+
+            nav ul li a {
+                display: inline-block !important;
+                padding: 0.4rem 0.8rem !important;
+                background: rgba(139, 21, 56, 0.08) !important;
+                border-radius: 20px !important;
+                font-size: 0.88rem !important;
+                white-space: nowrap !important;
+                text-decoration: none !important;
+            }
+
+            .container {
+                padding: 1.25rem 0.75rem !important;
+            }
+
+            .section {
+                padding: 1.5rem 1rem !important;
+                margin-bottom: 2rem !important;
+                border-radius: 16px !important;
+            }
+
+            .section h2 {
+                font-size: 1.65rem !important;
+                line-height: 1.3 !important;
+                margin-bottom: 1rem !important;
+            }
+
+            .section p {
+                font-size: 1.05rem !important;
+                line-height: 1.6 !important;
+            }
+
+            .timeline-container {
+                padding: 1rem 0 !important;
+            }
+
+            .timeline-line {
+                left: 1.2rem !important;
+            }
+
+            .period-marker {
+                left: 1.2rem !important;
+                width: 30px !important;
+                height: 30px !important;
+            }
+
+            .period-content,
+            .timeline-period:nth-child(odd) .period-content,
+            .timeline-period:nth-child(even) .period-content {
+                margin-left: 2.8rem !important;
+                margin-right: 0.25rem !important;
+                width: calc(100% - 3.2rem) !important;
+                padding: 1.2rem 1rem !important;
+                border-radius: 14px !important;
+                text-align: left !important;
+            }
+
+            .period-header h3 {
+                font-size: 1.3rem !important;
+            }
+
+            .period-years {
+                font-size: 0.95rem !important;
+            }
+        }
+
+    </style>
+    <link rel="stylesheet" href="assets/css/accessibility.css">
+    <link rel="stylesheet" href="assets/css/features.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Вечные Образы</h1>
+            <div class="subtitle">Наследие Женщин Беларуси</div>
+            <div class="year-badge">ГОД БЕЛОРУССКОЙ ЖЕНЩИНЫ • 2026</div>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#intro">О проекте</a></li>
+            <li><a href="#timeline">Линия Времени</a></li>
+            <li><a href="gallery.html">Аллея Славы</a></li>
+            <li><a href="map.html">Карта</a></li>
+            <li><a href="#chronicles">Народная Летопись</a></li>
+            <li><a href="education.html">Урок в будущее</a></li>
+        </ul>
+    </nav>
+
+    <div id="readingModeToolbar" class="reading-toolbar" role="group" aria-label="Режим чтения биографий">
+        <button type="button" class="heritage-button" data-easy-toggle aria-pressed="false" aria-describedby="easyModeHint">Простой текст</button>
+        <p id="easyModeHint" data-easy-hint>Биографии простыми словами: короткие предложения и объяснения сложных терминов. Включите режим и откройте карточку героини.</p>
+    </div>
+
+    <div class="container">
+        <!-- Текст из PDF стр. 4 -->
+        <section id="intro" class="section">
+            <div class="intro-grid">
+                <!-- Текстовая часть -->
+                <div>
+                    <h2>Добро пожаловать в пространство «Вечных Образов»</h2>
+                    <p>
+                        Перед вами – живая история силы, мудрости и созидательной энергии.
+                        Здесь оживают судьбы женщин, чья отвага, талант и преданность делу веками создавали Беларусь.
+                        Это не просто архив. Это мост между эпохами, на котором вы сможете прикоснуться к подлинным
+                        документам и артефактам,
+                        побеседовать с великими соотечественницами через диалоговый ИИ, шагнуть в их эпоху с помощью
+                        виртуальной реальности,
+                        вписать историю своей семьи в народную летопись.
+                    </p>
+                    <p>
+                        Исследуйте «Линию Времени», чтобы выбрать путь. Или сразу начните путешествие с «Аллеи Славы».
+                        Наследие ждет своего хранителя. Ваше путешествие начинается сейчас.
+                    </p>
+                </div>
+
+                <!-- Видео справа -->
+                <div
+                    style="position: relative; border-radius: 16px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,0.15);">
+                    <!-- ЗАМЕНИТЕ URL_ВАШЕГО_ВИДЕО на ссылку YouTube или путь к вашему видео -->
+                    <!-- Для YouTube: используйте embed ссылку, например: https://www.youtube.com/embed/VIDEO_ID -->
+                    <!-- Для локального видео: используйте <video> тег с вашим файлом -->
+
+                    <!-- Вариант 1: YouTube видео -->
+                    <!-- <iframe width="100%" height="315" src="URL_ВАШЕГО_ВИДЕО" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="border-radius: 16px;"></iframe> -->
+
+                    <!-- Вариант 2: Локальное видео -->
+                    <video width="100%" controls style="border-radius: 16px;">
+                        <source src="assets/video/efraanim.mp4" type="video/mp4">
+                        Ваш браузер не поддерживает видео.
+                    </video>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Описание из PDF стр. 2 -->
+        <section id="timeline" class="timeline-section">
+            <div class="section-title-box" style="text-align:center;">
+                <h2>Линия Времени</h2>
+                <p>Основной навигатор по эпохам и судьбам</p>
+            </div>
+
+            <div class="timeline-container">
+                <div class="timeline-line"></div>
+
+                <!-- 1. Княжества и ВКЛ -->
+                <div class="timeline-period">
+                    <div class="period-marker"></div>
+                    <div class="period-content">
+                        <div class="period-title">Княжества и Великое Княжество Литовское</div>
+                        <div class="period-dates">XII – XVI вв.</div>
+                        <div class="period-description">Время формирования национальной идентичности.</div>
+                        <div class="women-list">
+                            <div class="woman-card" onclick="openModal('euphrosyne')">
+                                <div class="woman-name">Евфросиния Полоцкая</div>
+                                <div class="woman-years">ок. 1104–1173</div>
+                                <div class="woman-description">Княжна, первая восточнославянская просветительница,
+                                    основательница монастырей, школ и библиотек. Канонизирована как святая.</div>
+                            </div>
+                            <div class="woman-card" onclick="openModal('anastasia')">
+                                <div class="woman-name">Анастасия Слуцкая</div>
+                                <div class="woman-years">конец XV — первая половина XVI века</div>
+                                <div class="woman-description">Княгиня, защитница Слуцкого княжества от татарских
+                                    набегов. Символ мужества и способности женщины к управлению в военное время.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Речь Посполитая -->
+                <div class="timeline-period">
+                    <div class="period-marker"></div>
+                    <div class="period-content">
+                        <div class="period-title">Речь Посполитая</div>
+                        <div class="period-dates">XVI – конец XVIII вв.</div>
+                        <div class="period-description">Эпоха культурного расцвета.</div>
+                        <div class="women-list">
+                            <div class="woman-card" onclick="openModal('barbara')">
+                                <div class="woman-name">Барбара Радзивилл</div>
+                                <div class="woman-years">1520–1551</div>
+                                <div class="woman-description">Королева польская и великая княгиня литовская, одна из
+                                    самых романтических и трагических фигур эпохи. Объект культурного мифа и
+                                    покровительница искусств.</div>
+                            </div>
+                            <div class="woman-card" onclick="openModal('franciszka')">
+                                <div class="woman-name">Франциска Урсула Радзивилл</div>
+                                <div class="woman-years">1705–1753</div>
+                                <div class="woman-description">Первая женщина-драматург в истории белорусской и польской
+                                    литературы, писала на польском языке. Основательница домашнего театра в Несвиже.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Российская империя -->
+                <div class="timeline-period">
+                    <div class="period-marker"></div>
+                    <div class="period-content">
+                        <div class="period-title">Российская империя</div>
+                        <div class="period-dates">конец XVIII – 1917 гг.</div>
+                        <div class="period-description">Время национального возрождения.</div>
+                        <div class="women-list">
+                            <div class="woman-card" onclick="openModal('tetka')">
+                                <div class="woman-name">Алоиза Пашкевич (Тётка)</div>
+                                <div class="woman-years">1876–1916</div>
+                                <div class="woman-description">Одна из основательниц современной белорусской литературы,
+                                    поэтесса, писательница, общественно-политическая деятельница.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Межвоенный период -->
+                <div class="timeline-period">
+                    <div class="period-marker"></div>
+                    <div class="period-content">
+                        <div class="period-title">Межвоенный период (Западная Беларусь / БССР)</div>
+                        <div class="period-dates">1921–1939 гг.</div>
+                        <div class="period-description">Время формирования национального театрального искусства.</div>
+                        <div class="women-list">
+                            <div class="woman-card" onclick="openModal('galina')">
+                                <div class="woman-name">Галина Макарова</div>
+                                <div class="woman-years">1919–1993</div>
+                                <div class="woman-description">Актриса театра и кино, народная артистка СССР (1980). Купаловский театр, фильмы «Вдовы» и «Белые росы».</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. ВОВ -->
+                <div class="timeline-period">
+                    <div class="period-marker"></div>
+                    <div class="period-content">
+                        <div class="period-title">Великая Отечественная война</div>
+                        <div class="period-dates">1941–1945 гг.</div>
+                        <div class="period-description">Время невыразимого героизма женщин, отдавших жизнь за свободу
+                            Родины.</div>
+                        <div class="women-list">
+                            <div class="woman-card" onclick="openModal('vera')">
+                                <div class="woman-name">Вера Хоружая</div>
+                                <div class="woman-years">1903–1942</div>
+                                <div class="woman-description">Участница подпольного и партизанского движения, автор «Писем на волю». В 1942 году работала в оккупированном Витебске.</div>
+                            </div>
+                            <div class="woman-card" onclick="openModal('mariya')">
+                                <div class="woman-name">Мария Осипова</div>
+                                <div class="woman-years">1908–1999</div>
+                                <div class="woman-description">Участница минского подполья, руководитель операции по
+                                    ликвидации гауляйтера Вильгельма Кубе. Герой Советского Союза.</div>
+                            </div>
+                            <div class="woman-card" onclick="openModal('zinaida')">
+                                <div class="woman-name">Зинаида Туснолобова-Марченко</div>
+                                <div class="woman-years">1920–1980</div>
+                                <div class="woman-description">Санинструктор, вынесла с поля боя 128 раненых бойцов.
+                                    После тяжелого ранения и ампутации конечностей стала символом мужества. Герой
+                                    Советского Союза.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6. Советский период -->
+                <div class="timeline-period">
+                    <div class="period-marker"></div>
+                    <div class="period-content">
+                        <div class="period-title">Послевоенное восстановление и советский период</div>
+                        <div class="period-dates">1945–1991 гг.</div>
+                        <div class="period-description">Время культурного возрождения, выдающихся научных достижений и признания талантов.</div>
+                        <div class="women-list">
+                            <div class="woman-card" onclick="openModal('stanyuta')">
+                                <div class="woman-name">Стефания Станюта</div>
+                                <div class="woman-years">1905–2000</div>
+                                <div class="woman-description">Народная артистка СССР и БССР, легендарная актриса театра и кино, символ белорусской сцены.</div>
+                            </div>
+                            <div class="woman-card" onclick="openModal('kulakovskaya')">
+                                <div class="woman-name">Тамара Кулаковская</div>
+                                <div class="woman-years">1919–1986</div>
+                                <div class="woman-description">Член-корреспондент АН БССР, доктор сельскохозяйственных наук, почвовед, агрохимик, директор Института почвоведения и агрохимии.</div>
+                            </div>
+                            <div class="woman-card" onclick="openModal('hotyleva')">
+                                <div class="woman-name">Любовь Хотылёва</div>
+                                <div class="woman-years">1928–2024</div>
+                                <div class="woman-description">Академик НАН Беларуси, генетик, директор Института генетики и цитологии, создательница высокоурожайных сортов растений.</div>
+                            </div>
+                            <div class="woman-card" onclick="openModal('zaharevich')">
+                                <div class="woman-name">Мария Захаревич</div>
+                                <div class="woman-years">род. 1936</div>
+                                <div class="woman-description">Народная артистка Беларуси, прима Национального академического театра имени Янки Купалы.</div>
+                            </div>
+                            <div class="woman-card" onclick="openModal('nadezhda')">
+                                <div class="woman-name">Надежда Ходасевич-Леже</div>
+                                <div class="woman-years">1904–1982</div>
+                                <div class="woman-description">Художница-авангардистка, муза Фернана Леже. Родилась в д. Осетище Витебской губернии. Создала музей имени мужа во Франции.</div>
+                            </div>
+                            <div class="woman-card" onclick="openModal('sofya')">
+                                <div class="woman-name">Софья Ковалевская</div>
+                                <div class="woman-years">1850–1891</div>
+                                <div class="woman-description">Математик и писательница, профессор Стокгольмской высшей школы. Детские годы связаны с имением Полибино.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 7. Современность -->
+                <div class="timeline-period">
+                    <div class="period-marker"></div>
+                    <div class="period-content">
+                        <div class="period-title">Современная независимая Беларусь</div>
+                        <div class="period-dates">с 1991 г.</div>
+                        <div class="period-description">Время новых достижений, государственного строительства, науки, культуры и мирового признания.</div>
+                        <div class="women-list">
+                            <!-- Государственное управление -->
+                            <div class="woman-card" onclick="openModal('kochanova')">
+                                <div class="woman-name">Наталья Кочанова</div>
+                                <div class="woman-years">род. 1960</div>
+                                <div class="woman-description">Председатель Совета Республики Национального собрания Республики Беларусь, видный государственный деятель.</div>
+                            </div>
+                            <div class="woman-card" onclick="openModal('yermoshina')">
+                                <div class="woman-name">Лидия Ермошина</div>
+                                <div class="woman-years">род. 1953</div>
+                                <div class="woman-description">Председатель Центральной избирательной комиссии Республики Беларусь (1996–2021), заслуженный юрист Республики Беларусь.</div>
+                            </div>
+                            <div class="woman-card" onclick="openModal('shchetkina')">
+                                <div class="woman-name">Марианна Щёткина</div>
+                                <div class="woman-years">род. 1958</div>
+                                <div class="woman-description">Министр труда и социальной защиты (2009–2016), зам. Председателя Совета Республики, председатель Белорусского союза женщин.</div>
+                            </div>
+                            <div class="woman-card" onclick="openModal('pavlyuchenko')">
+                                <div class="woman-name">Наталия Павлюченко</div>
+                                <div class="woman-years">род. 1977</div>
+                                <div class="woman-description">В 2024 году назначена министром труда и социальной защиты Республики Беларусь.</div>
+                            </div>
+                            <div class="woman-card" onclick="openModal('drobyshevskaya')">
+                                <div class="woman-name">Инесса Дробышевская</div>
+                                <div class="woman-years">род. 1947</div>
+                                <div class="woman-description">Министр здравоохранения Беларуси (1994–1997), доктор медицинских наук, профессор.</div>
+                            </div>
+                            <div class="woman-card" onclick="openModal('ananich')">
+                                <div class="woman-name">Лилия Ананич</div>
+                                <div class="woman-years">род. 1960</div>
+                                <div class="woman-description">Министр информации Республики Беларусь (2014–2017), депутат Палаты представителей, общественный деятель.</div>
+                            </div>
+                            <div class="woman-card" onclick="openModal('morgunova')">
+                                <div class="woman-name">Елена Моргунова</div>
+                                <div class="woman-years">назн. 2025</div>
+                                <div class="woman-description">Председатель Государственного комитета по стандартизации Республики Беларусь, председатель Электротехнического комитета.</div>
+                            </div>
+
+                            <!-- Космос и спорт -->
+                            <div class="woman-card" onclick="openModal('marina')">
+                                <div class="woman-name">Марина Василевская</div>
+                                <div class="woman-years">род. 1990</div>
+                                <div class="woman-description">Первая женщина-космонавт суверенной Беларуси, Герой Беларуси, участница экспедиции на МКС (2024).</div>
+                            </div>
+                            <div class="woman-card" onclick="openModal('darya')">
+                                <div class="woman-name">Дарья Домрачева</div>
+                                <div class="woman-years">род. 1986</div>
+                                <div class="woman-description">Четырёхкратная олимпийская чемпионка по биатлону, Герой Беларуси, легенда мирового спорта.</div>
+                            </div>
+
+                            <!-- Наука и медицина -->
+                            <div class="woman-card" onclick="openModal('aleynikova')">
+                                <div class="woman-name">Ольга Алейникова</div>
+                                <div class="woman-years">род. 1951</div>
+                                <div class="woman-description">Член-корреспондент НАН Беларуси, онкогематолог, основоположник детской онкологии и гематологии в Беларуси.</div>
+                            </div>
+                            <div class="woman-card" onclick="openModal('kolomiyets')">
+                                <div class="woman-name">Эмилия Коломиец</div>
+                                <div class="woman-years">род. 1949</div>
+                                <div class="woman-description">Член-корреспондент НАН Беларуси, микробиолог, биотехнолог, директор Института микробиологии НАНБ.</div>
+                            </div>
+
+                            <!-- Культура, литература и просвещение -->
+                            <div class="woman-card" onclick="openModal('rublevskaya')">
+                                <div class="woman-name">Людмила Рублевская</div>
+                                <div class="woman-years">род. 1965</div>
+                                <div class="woman-description">Писательница, поэтесса, литературный критик, автор популярных исторических романов и детективов.</div>
+                            </div>
+                            <div class="woman-card" onclick="openModal('lisitskaya')">
+                                <div class="woman-name">Тамара Лисицкая</div>
+                                <div class="woman-years">род. 1974</div>
+                                <div class="woman-description">Телеведущая, телережиссёр, писательница, радиоведущая, сценарист.</div>
+                            </div>
+                            <div class="woman-card" onclick="openModal('irina')">
+                                <div class="woman-name">Ирина Богданович</div>
+                                <div class="woman-years">род. 1956</div>
+                                <div class="woman-description">Белорусская поэтесса, переводчица с польского языка и литературовед. Автор сборников «Фрэскі», «Сармацкі альбом».</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div> <!-- Закрытие timeline-container -->
+        </section> <!-- Закрытие section -->
+
+        <section id="gallery" class="section">
+            <h2>Аллея Славы</h2>
+            <p>
+                Это персональные, наполненные технологиями залы для каждой героини, где оживают портреты, а документы
+                превращаются в интерактивные истории. Платформа формирует целостный, визуально богатый и технологически
+                продвинутый пантеон белорусских женщин.
+            </p>
+            <a href="gallery.html" class="cta-button">Исследовать галерею</a>
+        </section>
+
+                <section id="map-section" class="section">
+            <h2>Карта Памяти: Женщины Гродно</h2>
+            <p>
+                Интерактивный краеведческий маршрут с профессиональным двуязычным аудиогидом по историческим местам Гродно,
+                связанным с судьбами и подвигами выдающихся женщин — от Элизы Ожешко и Веры Хоружей до героинь Великой Отечественной войны.
+            </p>
+            <a href="map.html" class="cta-button">🗺 Открыть карту и аудиогид</a>
+        </section>
+
+        <section id="chronicles" class="section">
+            <h2>Народная Летопись</h2>
+            <p>
+                Краудсорсинговый архив семейных подвигов. Раздел превращает каждого пользователя в соавтора, собирая
+                бесценный пласт семейной, локальной истории, тем самым создавая живую, растущую коллективную память
+                нации.
+            </p>
+            <button class="cta-button" onclick="openChronicleModal()">Добавить свою историю</button>
+        </section>
+
+        <section id="education" class="section">
+            <h2>Урок в будущее</h2>
+            <p>
+                Образовательный хаб для учителей и учеников. Интеграция платформы в образовательный процесс через
+                готовые методические комплексы, виртуальные уроки и экскурсии.
+            </p>
+            <a href="education.html" class="cta-button">Начать обучение</a>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2026 Вечные Образы: Наследие Женщин Беларуси</p>
+        <p>Год белорусской женщины</p>
+    </footer>
+
+    <!-- Модальное окно для Женщин -->
+    <div class="modal" id="modal" onclick="if(event.target === this) closeModal()">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">×</button>
+
+            <div class="modal-header">
+                <div class="modal-name" id="modalName"></div>
+                <div class="modal-years" id="modalYears"></div>
+            </div>
+
+            <div class="modal-body">
+                <img id="modalImage" src="" alt="">
+
+                <div class="modal-description" id="modalDescription"></div>
+                <div id="modalSources"></div>
+
+                <div class="modal-quote">
+                    <span id="modalQuote"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+        <!-- Модальное окно для Летописи -->
+    <div class="modal" id="chronicleModal">
+        <div class="modal-content" style="max-height: 90vh; overflow-y: auto;">
+            <div class="modal-header chronicle-header">
+                <button class="modal-close" onclick="closeChronicleModal()">×</button>
+                <div class="modal-name">Народная летопись</div>
+                <div class="modal-years">Сохраним память о женщинах Беларуси</div>
+            </div>
+            <div class="modal-body">
+                <p style="margin-bottom: 20px; font-style: italic; color: #555;">
+                    Поделитесь историей о выдающейся женщине Беларуси: вашей маме, бабушке, наставнице, враче, труженице или землячке. Перед отправкой выполняется автоматическая проверка по правилам. Публикацию проверяет редактор.
+                </p>
+                <form id="chronicleForm" class="chronicle-form" onsubmit="submitChronicle(event)">
+                    <div style="display: none; visibility: hidden;">
+                        <label>Не заполняйте это поле</label>
+                        <input type="text" name="spam_check" id="spam_check">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="heroineName">Имя и фамилия героини *</label>
+                        <input type="text" id="heroineName" name="heroine_name" placeholder="Например: Надежда Ивановна Ковалева" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group" style="margin-bottom: 0;">
+                            <label for="heroineYears">Годы жизни / Эпоха</label>
+                            <input type="text" id="heroineYears" name="heroine_years" placeholder="Например: 1924–2008 или ВОВ">
+                        </div>
+                        <div class="form-group" style="margin-bottom: 0;">
+                            <label for="heroineRegion">Город / Регион Беларуси</label>
+                            <input type="text" id="heroineRegion" name="heroine_region" placeholder="Например: Полоцк, Гродненская обл.">
+                        </div>
+                    </div>
+
+                    <div class="form-group" style="margin-top: 1rem;">
+                        <label for="storyText">История о её жизни, труде или подвиге *</label>
+                        <textarea id="storyText" name="story" rows="6"
+                            placeholder="Расскажите о её жизненном пути, профессии, преодолении трудностей, добрых делах или вкладе в жизнь родного края..." required
+                            style="resize: vertical; min-height: 120px;"></textarea>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group" style="margin-bottom: 0;">
+                            <label for="authorName">Ваше имя / Кем приходитесь</label>
+                            <input type="text" id="authorName" name="author_name" placeholder="Например: внук Михаил, землячка">
+                        </div>
+                        <div class="form-group" style="margin-bottom: 0;">
+                            <label for="userEmail">Email или Телефон (для связи) *</label>
+                            <input type="text" id="userEmail" name="user_email" placeholder="vash_email@example.com или +375..." required>
+                        </div>
+                    </div>
+
+                    <div id="chronicleStatus" class="chronicle-status-box"></div>
+
+                    <div style="text-align: center; margin-top: 1.5rem;">
+                        <button type="submit" class="submit-button" id="submitBtn">✨ Проверить и отправить в летопись</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/data/heroines.js"></script>
+    <script src="assets/js/data/person-sources.js"></script>
+    <script>
+        // Главная и галерея используют одни и те же биографии и даты.
+        const womenData = Object.fromEntries(Object.entries(HeritageHeroines)
+            .map(([id, person]) => [id, { ...person, description: person.bio }]));
+        document.querySelectorAll('.woman-card[onclick]').forEach(card => {
+            const id = card.getAttribute('onclick').match(/openModal\('([^']+)'\)/)?.[1];
+            const person = womenData[id];
+            if (!person) return;
+            card.querySelector('.woman-name').textContent = person.name;
+            card.querySelector('.woman-years').textContent = person.years;
+            card.querySelector('.woman-description').textContent = person.bio;
+        });
+
+        function openModal(womanId) {
+            const woman = womenData[womanId];
+            if (!woman) return;
+
+            document.getElementById('modalName').textContent = woman.name;
+            document.getElementById('modalYears').textContent = woman.years;
+            document.getElementById('modalDescription').textContent = woman.description;
+            globalThis.HeritageEasyRead?.attach('modalDescription', womanId);
+            HeritageSources.render(document.getElementById('modalSources'), woman);
+            document.getElementById('modalQuote').textContent = woman.quote;
+            document.querySelector('.modal-quote').classList.toggle('summary', woman.quoteKind === 'summary');
+
+            // Обработка изображения
+            const modalImage = document.getElementById('modalImage');
+            if (woman.img) {
+                modalImage.src = woman.img;
+                modalImage.alt = woman.imageAlt || woman.name;
+                modalImage.style.objectPosition = woman.imagePosition || 'center';
+                modalImage.style.display = 'block';
+            } else {
+                modalImage.style.display = 'none';
+            }
+
+            document.getElementById('modal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            globalThis.HeritageEasyRead?.cancel('modalDescription');
+            document.getElementById('modal').classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        function openChronicleModal() {
+            document.getElementById('chronicleModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeChronicleModal() {
+            document.getElementById('chronicleModal').classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        window.addEventListener('click', function (e) {
+            const modal = document.getElementById('modal');
+            const chronicleModal = document.getElementById('chronicleModal');
+            if (e.target === modal) closeModal();
+            if (e.target === chronicleModal) closeChronicleModal();
+        });
+
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href && href.startsWith('#')) {
+                    e.preventDefault();
+                    const targetElement = document.querySelector(href);
+                    if (targetElement) {
+                        targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }
+                }
+            });
+        });
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.timeline-period').forEach(period => observer.observe(period));
+
+        // ==========================================
+        //  НАРОДНАЯ ЛЕТОПИСЬ: ИИ-МОДЕРАЦИЯ И ОНЛАЙН-ТАБЛИЦА
+        // ==========================================
+        const SHEETDB_API_URL = "https://sheetdb.io/api/v1/730zoh2g36cm8";
+
+        // Бережная минимальная автомодерация историй
+        function moderateChronicleStory(data) {
+            const text = (data.heroine_name + " " + data.story).toLowerCase();
+            const cleanStory = data.story.trim();
+
+            // 1. Проверка длины (слишком короткий текст)
+            if (cleanStory.length < 30) {
+                return {
+                    passed: false,
+                    reason: "История слишком короткая. Расскажите подробнее о жизни или поступке героини (минимум 30 символов)."
+                };
+            }
+
+            // 2. Проверка на спам-ссылки и рекламу
+            const spamLinkRegex = /(https?:\/\/|www\.|t\.me\/|bit\.ly|\.ru\/|\.com\/|casino|казино|1xbet|крипт|bitcoin|usdt|заработок|ставки на спорт|порно|sex|виагра)/i;
+            if (spamLinkRegex.test(text)) {
+                return {
+                    passed: false,
+                    reason: "Текст содержит рекламные ссылки или коммерческие упоминания, что не допускается в Народной летописи."
+                };
+            }
+
+            // 3. Проверка на нецензурную брань и агрессию
+            const profanityRegex = /(хуй|пизд|ебат|бляд|сука|мудак|говно|долбо|шлюх|ублюд|чмо|гандон)/i;
+            if (profanityRegex.test(text)) {
+                return {
+                    passed: false,
+                    reason: "Текст содержит ненормативную лексику или оскорбления. Пожалуйста, соблюдайте уважительный тон."
+                };
+            }
+
+            // 4. Проверка на бессмысленный набор букв (keyboard mash)
+            const gibberishRegex = /([а-яa-z])\1{5,}|(asdfgh|qwertz|zxcvbn|йцукен|фывапр)/i;
+            if (gibberishRegex.test(text)) {
+                return {
+                    passed: false,
+                    reason: "Текст содержит повторяющиеся символы или бессмысленный набор букв."
+                };
+            }
+
+            // 5. Оценка релевантности и присвоение статуса ИИ
+            const positiveKeywords = /женщин|бабушк|мам|матер|сестр|доч|девушк|героин|ветеран|врач|учител|тружениц|партизан|войн|беларус|жизн|родн|подвиг|семь|памят|труд|человек/i;
+            let aiStatus = 'Автоматическая проверка пройдена';
+            if (!positiveKeywords.test(text)) {
+                aiStatus = 'Требует внимания редактора';
+            }
+
+            return {
+                passed: true,
+                aiStatus: aiStatus
+            };
+        }
+
+        async function submitChronicle(event) {
+            event.preventDefault();
+            const spamCheck = document.getElementById('spam_check').value;
+            if (spamCheck) return;
+
+            const btn = document.getElementById('submitBtn');
+            const statusBox = document.getElementById('chronicleStatus');
+            const originalText = btn.textContent;
+
+            const formData = {
+                heroine_name: document.getElementById('heroineName').value.trim(),
+                heroine_years: document.getElementById('heroineYears').value.trim(),
+                heroine_region: document.getElementById('heroineRegion').value.trim(),
+                story: document.getElementById('storyText').value.trim(),
+                author_name: document.getElementById('authorName').value.trim(),
+                user_email: document.getElementById('userEmail').value.trim()
+            };
+
+            // Шаг 1: Автомодерация
+            statusBox.className = 'chronicle-status-box loading';
+            statusBox.textContent = 'Проверяем текст по правилам перед отправкой…';
+            btn.disabled = true;
+
+            await new Promise(r => setTimeout(r, 450)); // небольшая пауза проверки
+            const moderation = moderateChronicleStory(formData);
+
+            if (!moderation.passed) {
+                statusBox.className = 'chronicle-status-box error';
+                statusBox.textContent = '⚠️ ' + moderation.reason;
+                btn.disabled = false;
+                return;
+            }
+
+            // Шаг 2: Успешно проверено -> Отправка в онлайн-таблицу
+            statusBox.className = 'chronicle-status-box loading';
+            statusBox.textContent = `✓ ${moderation.aiStatus}! Заносим в онлайн-таблицу летописи...`;
+
+            const payload = {
+                data: [{
+                    'Дата и время': new Date().toLocaleString('ru-RU'),
+                    'Имя героини': formData.heroine_name,
+                    'Годы жизни / Эпоха': formData.heroine_years || 'Не указано',
+                    'Город / Регион': formData.heroine_region || 'Беларусь',
+                    'История': formData.story,
+                    'Автор истории': formData.author_name || 'Анонимно',
+                    'Email / Контакт': formData.user_email,
+                    'Статус ИИ': moderation.aiStatus,
+                    'Опубликовано на сайте': 'Нет'
+                }]
+            };
+
+            try {
+                const response = await fetch(SHEETDB_API_URL, {
+                    method: 'POST',
+                    headers: { 
+                        'Content-Type': 'application/json',
+                        'Accept': 'application/json'
+                    },
+                    body: JSON.stringify(payload)
+                });
+
+                if (response.ok) {
+                    statusBox.className = 'chronicle-status-box success';
+                    statusBox.innerHTML = '🎉 <strong>Спасибо!</strong> Ваша история успешно добавлена в Народную летопись и передана редактору.';
+                    
+                    // Резервное сохранение в локальное хранилище браузера
+                    try {
+                        const localList = JSON.parse(localStorage.getItem('my_chronicles') || '[]');
+                        localList.push(payload.data[0]);
+                        localStorage.setItem('my_chronicles', JSON.stringify(localList));
+                    } catch(e) {}
+
+                    setTimeout(() => {
+                        document.getElementById('chronicleForm').reset();
+                        statusBox.style.display = 'none';
+                        closeChronicleModal();
+                        btn.textContent = originalText;
+                        btn.disabled = false;
+                    }, 3000);
+                } else {
+                    throw new Error('Ошибка записи в таблицу: ' + response.status);
+                }
+            } catch (err) {
+                console.error('Ошибка отправки:', err);
+                statusBox.className = 'chronicle-status-box error';
+                statusBox.textContent = 'Ошибка связи с таблицей. Пожалуйста, попробуйте еще раз.';
+                btn.disabled = false;
+            }
+        }
+    </script>
+
+        <script src="assets/js/chat-config.js"></script>
+        <script src="assets/js/api-client.js"></script>
+        <script src="assets/js/local-preview.js"></script>
+        <script src="assets/js/data/simple-biographies.js"></script>
+        <script src="assets/js/easy-read.js"></script>
+        <script src="assets/js/accessibility.js" defer></script>
+</body>
+
+</html>
