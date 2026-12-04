@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Крест Евфросинии — поставить на стол</title>
+    <link rel="stylesheet" href="assets/css/features.css"><link rel="stylesheet" href="assets/css/ar-surface.css"><link rel="stylesheet" href="assets/css/accessibility.css">
+    <script type="module" src="assets/vendor/model-viewer/model-viewer.min.js"></script><script src="assets/js/ar-surface.js" defer></script>
+</head>
+<body>
+    <header><a href="gallery.html">Галерея героинь</a><a href="index.html">Вечные образы</a></header>
+    <main class="surface-layout">
+        <section class="surface-copy"><p class="eyebrow">НАСЛЕДИЕ РЯДОМ</p><h1>Крест Евфросинии Полоцкой</h1><p class="surface-lead">Рассмотрите цифровую модель со всех сторон или поставьте её на свой стол с помощью камеры телефона.</p>
+            <ol><li>Откройте страницу на телефоне и нажмите «Поставить на стол».</li><li>Разрешите AR-сеанс и медленно наведите камеру на хорошо освещённый стол.</li><li>Когда поверхность определится, коснитесь её, чтобы разместить модель. Масштаб можно менять жестом.</li></ol>
+            <p id="surfaceStatus" class="surface-status" role="status">Загружаем 3D-модель…</p>
+            <button id="surfaceLaunch" class="heritage-button" type="button" disabled>Поставить на стол</button>
+            <button id="surfaceReset" class="heritage-button secondary" type="button">Сбросить ракурс</button>
+            <p class="feature-status">Если AR недоступен, модель можно вращать пальцем или мышью и приближать. Камера включается только после запуска AR. Портрет и распечатка не нужны.</p>
+            <details class="surface-help"><summary>Совместимость и помощь</summary><p>Для распознавания поверхности нужны совместимые телефон и браузер. На Android используется WebXR или Scene Viewer, на iPhone — Quick Look. Некоторые элементы страницы недоступны внутри системного просмотра.</p><p>На телефоне страницу нужно открывать по HTTPS. Локальный адрес localhost подходит для проверки на компьютере; адрес компьютера по обычному HTTP на телефоне не подойдёт.</p><a href="ar-view.html">Открыть прежний режим с маркером</a></details>
+            <p class="model-note">Цифровая учебная модель из проекта. Её внешний вид и размеры не являются музейной экспертизой оригинала.</p>
+        </section>
+        <section class="surface-stage" aria-label="Интерактивная модель Креста">
+            <model-viewer id="crossViewer" src="assets/models/sample.glb" alt="Цифровая модель Креста Евфросинии Полоцкой" ar ar-modes="webxr scene-viewer quick-look" ar-placement="floor" camera-controls touch-action="pan-y" camera-orbit="90deg 75deg auto" shadow-intensity="1" exposure="1" scale="0.3 0.3 0.3" loading="eager" reveal="auto">
+                <button slot="ar-button" class="heritage-button viewer-ar-button">Поставить на стол</button>
+                <div slot="progress-bar" id="surfaceProgress" role="progressbar" aria-label="Загрузка модели" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
+                <div class="surface-prompt" id="surfacePrompt" hidden>Медленно перемещайте телефон, чтобы найти поверхность</div>
+            </model-viewer>
+            <div class="stage-caption"><span>3D / AR</span><span>Вращайте модель, чтобы рассмотреть детали</span></div>
+        </section>
+    </main>
+    <script src="assets/js/local-preview.js"></script><script src="assets/js/accessibility.js" defer></script>
+</body>
+</html>

@@ -1,9 +1,9 @@
 'use strict';
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
-const heroines = require('../js/heroines.js');
-const policy = require('../js/chat-policy.js');
-const { answerChat, cleanAnswer, createServer } = require('../server.js');
+const heroines = require('../public/assets/js/data/heroines.js');
+const policy = require('../public/assets/js/chat-policy.js');
+const { answerChat, cleanAnswer, createServer } = require('../backend/server.cjs');
 
 for (const [id, heroine] of Object.entries(heroines)) {
     test(`${id}: собственные факты, граница времени и ограничения тем`, () => {
@@ -146,7 +146,7 @@ test('HTTP: API и статические страницы работают, с�
     t.after(() => new Promise(resolve => { server.closeAllConnections(); server.close(resolve); }));
     const base = `http://127.0.0.1:${server.address().port}`;
     assert.equal((await fetch(base + '/gallery.html')).status, 200);
-    assert.equal((await fetch(base + '/js/heroines.js')).status, 200);
+    assert.equal((await fetch(base + '/assets/js/data/heroines.js')).status, 200);
     for (const file of ['/.env', '/.git/config', '/server.js', '/tests/chat.test.js', '/%2eenv', '/js/%2e%2e%5cserver.js']) {
         assert.equal((await fetch(base + file)).status, 404, file);
     }
